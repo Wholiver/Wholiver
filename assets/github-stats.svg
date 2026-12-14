@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Chenrui HU's GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 891, Total Commits  (last year) : 408, Total PRs: 85, Total Issues: 20, Contributed to (last year): 19</desc>
+        <desc id="descId">Total Stars Earned: 891, Total Commits  (last year) : 411, Total PRs: 85, Total Issues: 20, Contributed to (last year): 19</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 74.11699510308682;
+        stroke-dashoffset: 73.55171660938709;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >408</text>
+      >411</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
